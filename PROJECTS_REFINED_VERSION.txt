@@ -1,0 +1,5 @@
+FORMI PROJECTS REFINED
+Base: FORMI-REBUILT-MASTER
+Changed only: projects.html
+Added: projects-refined.css and projects-refined.js
+All other live pages and global files preserved byte-for-byte.

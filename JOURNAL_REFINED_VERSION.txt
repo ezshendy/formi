@@ -1,0 +1,5 @@
+FORMI JOURNAL REFINED
+Base: FORMI-PROJECTS-FINAL-POLISH
+Changed: journal.html
+Added: journal-article.html, journal.css, journal.js, journal-article.js, journal-data.js, six generated journal visuals.
+All journal stories and visuals are editorial demo content prepared for later management-screen replacement.

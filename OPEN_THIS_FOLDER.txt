@@ -1,0 +1,2 @@
+Open index.html directly from this folder.
+This is the only website root in the package.

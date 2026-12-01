@@ -1,0 +1,3 @@
+FORMI HOME BRAND FINAL
+Base: FORMI-MENU-REFINED
+Requested changes: larger top logo, slightly larger MENU, smaller/rebalanced FORMI word in the Home footer.

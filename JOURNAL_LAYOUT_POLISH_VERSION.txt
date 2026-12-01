@@ -1,0 +1,5 @@
+FORMI JOURNAL LAYOUT POLISH
+Base: FORMI-JOURNAL-RESTORED-COMPLETE
+Only journal.css changed.
+Journal cards use consistent 4:3 imagery; featured story 16:10 desktop; article hero 16:9 desktop; all mobile editorial images 4:3.
+Text hierarchy, captions, spacing, article measure and paragraph rhythm refined.

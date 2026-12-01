@@ -1,0 +1,5 @@
+FORMI PROJECT DETAIL REFINED
+Base: FORMI-PROJECTS-REFINED
+Changed: project.html and data.js
+Added: project-refined.css and project-refined.js
+Demo metadata and gallery imagery are placeholders designed for replacement through a future management screen.

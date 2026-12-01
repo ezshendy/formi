@@ -1,0 +1,6 @@
+FORMI PROJECTS FINAL POLISH
+Base: FORMI-PROJECT-DETAIL-REFINED
+Changed only: projects-refined.css and project-refined.css
+Project Archive secondary images standardized to 4:3.
+Project Detail secondary images standardized: feature 16:9, paired/detail images 4:3, hero unchanged.
+Typography and spacing polished without altering project data or other site pages.

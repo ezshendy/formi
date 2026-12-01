@@ -1,0 +1,5 @@
+FORMI MENU REFINED
+Base: FORMI-JOURNAL-LAYOUT-POLISH
+Changed only app.js and styles.css.
+No site content, page, journal data, project data, or images removed.
+Menu: full-screen editorial navigation, numbered links, active state, preview image, project inquiry CTA, keyboard Escape close, mobile layout.

@@ -1,0 +1,6 @@
+FORMI JOURNAL FINAL POLISH
+Base: FORMI-JOURNAL-FINAL
+Added generated Journal hero visual.
+Changed only journal.html and journal.css plus the new hero image.
+Typography below images, article cards, and article pages was rebalanced.
+Visual in this file was generated with Microsoft Copilot.
