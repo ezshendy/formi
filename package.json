@@ -3,13 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "FORMI public website with a secure CMS backend foundation",
-  "engines": {
-    "node": ">=20"
-  },
+  "engines": { "node": ">=20" },
   "scripts": {
     "start": "node server/index.js",
     "migrate": "node server/migrate.js",
-    "admin:create": "node server/create-admin.js"
+    "admin:create": "node server/create-admin.js",
+    "content:import": "node server/import-legacy-content.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
