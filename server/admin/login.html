@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>FORMI Admin — Sign in</title>
+</head>
+<body>
+  <main>
+    <h1>FORMI Admin</h1>
+    <p>Sign in to manage projects.</p>
+    <form id="login-form">
+      <p><label for="email">Email</label><br><input id="email" name="email" type="email" autocomplete="username" required maxlength="254"></p>
+      <p><label for="password">Password</label><br><input id="password" name="password" type="password" autocomplete="current-password" required></p>
+      <button type="submit">Sign in</button>
+    </form>
+    <p id="message" role="alert" aria-live="polite"></p>
+  </main>
+  <script src="/admin/assets/admin.js" defer></script>
+</body>
+</html>

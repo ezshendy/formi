@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>FORMI Admin — Projects</title>
+</head>
+<body>
+  <header>
+    <h1>FORMI Admin</h1>
+    <p>Projects CMS</p>
+    <p id="admin-identity"></p>
+    <button id="logout-button" type="button">Sign out</button>
+  </header>
+  <main>
+    <section aria-labelledby="overview-title">
+      <h2 id="overview-title">Dashboard</h2>
+      <p>Total projects: <strong id="count-total">—</strong></p>
+      <p>Published: <strong id="count-published">—</strong></p>
+      <p>Drafts: <strong id="count-drafts">—</strong></p>
+      <p>Featured: <strong id="count-featured">—</strong></p>
+    </section>
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <p><button id="new-project" type="button">Create project</button> <button id="refresh-projects" type="button">Refresh</button></p>
+      <p id="status-message" role="status" aria-live="polite"></p>
+      <ul id="project-list"></ul>
+    </section>
+    <section id="editor-section" aria-labelledby="editor-title" hidden>
+      <h2 id="editor-title">New project</h2>
+      <form id="project-form">
+        <input id="project-id" type="hidden">
+        <p><label for="name">Name *</label><br><input id="name" name="name" required maxlength="180"></p>
+        <p><label for="slug">Slug (leave blank to generate from name)</label><br><input id="slug" name="slug" maxlength="180"></p>
+        <p><label for="projectType">Project type</label><br><input id="projectType" name="projectType" maxlength="120"></p>
+        <p><label for="year">Year</label><br><input id="year" name="year" maxlength="30"></p>
+        <p><label for="location">Location</label><br><input id="location" name="location" maxlength="180"></p>
+        <p><label for="scope">Scope</label><br><input id="scope" name="scope" maxlength="500"></p>
+        <p><label for="shortDescription">Short description</label><br><textarea id="shortDescription" name="shortDescription" rows="3"></textarea></p>
+        <p><label for="concept">Concept</label><br><textarea id="concept" name="concept" rows="4"></textarea></p>
+        <p><label for="projectStory">Project story</label><br><textarea id="projectStory" name="projectStory" rows="6"></textarea></p>
+        <p><label for="materialsDescription">Materials description</label><br><textarea id="materialsDescription" name="materialsDescription" rows="3"></textarea></p>
+        <p><label for="materialTags">Material tags (comma separated)</label><br><input id="materialTags" name="materialTags"></p>
+        <p><label for="categories">Categories (comma separated)</label><br><input id="categories" name="categories"></p>
+        <p><label for="services">Services (comma separated)</label><br><input id="services" name="services"></p>
+        <p><label><input id="featured" name="featured" type="checkbox"> Featured project</label></p>
+        <p><label for="sortOrder">Sort order</label><br><input id="sortOrder" name="sortOrder" type="number" min="0" value="0"></p>
+        <p><label for="seoTitle">SEO title</label><br><input id="seoTitle" name="seoTitle" maxlength="180"></p>
+        <p><label for="metaDescription">Meta description</label><br><textarea id="metaDescription" name="metaDescription" rows="3" maxlength="320"></textarea></p>
+        <fieldset>
+          <legend>Project images</legend>
+          <label for="image-files">Upload JPEG, PNG, or WebP (up to 10 MB each)</label>
+          <input id="image-files" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          <button id="upload-images" type="button">Upload selected images</button>
+          <ul id="media-list"></ul>
+        </fieldset>
+        <p><button type="submit">Save draft</button> <button id="save-publish" type="button">Save and publish</button> <button id="cancel-edit" type="button">Cancel</button></p>
+      </form>
+    </section>
+  </main>
+  <script src="/admin/assets/admin.js" defer></script>
+</body>
+</html>
